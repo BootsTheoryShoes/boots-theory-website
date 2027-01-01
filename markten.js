@@ -5,11 +5,11 @@
 // Laat de rest van de websitebestanden ongemoeid.
 
 window.bootsTheoryAgenda = {
-  introductie: "In 2027 staan twee proefmarkten op de planning. Hier komen de definitieve namen, data en locaties zodra die bekend zijn.",
+  introductie: "Hieronder vind je de geplande markten. De definitieve namen, data en locaties worden aangevuld zodra die bekend zijn.",
 
   markten: [
-    { datum: "Mei 2027", naam: "Eerste proefmarkt", locatie: "datum en locatie volgen." }
+    { datum: "Mei 2027", naam: "Eerste markt", locatie: "datum en locatie volgen." }
   ],
 
-  opmerking: "De tweede proefmarkt wordt later aan de agenda toegevoegd."
+  opmerking: "Volg ons ook op Instagram voor de laatste updates!."
 };
