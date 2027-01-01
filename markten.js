@@ -5,7 +5,7 @@
 // Laat de rest van de websitebestanden ongemoeid.
 
 window.bootsTheoryAgenda = {
-  introductie: "Hieronder vind je de geplande markten. De definitieve namen, data en locaties worden aangevuld zodra die bekend zijn.",
+  introductie: "Hieronder vind je de geplande markten. De definitieve namen, data, en locaties worden aangevuld zodra die bekend zijn.",
 
   markten: [
     { datum: "Mei 2027", naam: "Eerste markt", locatie: "datum en locatie volgen." }
