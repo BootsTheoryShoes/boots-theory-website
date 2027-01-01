@@ -1,0 +1,100 @@
+/* Boots Theory — versie 7. Geen externe fonts of trackers. */
+:root {
+  color-scheme: light;
+  --ink: #29231d;
+  --muted: #625a4f;
+  --line: #beae96;
+  --paper: #e7dac4;
+  --accent: #784b36;
+  --soft: #ddcdb5;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  line-height: 1.65;
+}
+::selection { background: #ccb399; color: var(--ink); }
+a { color: inherit; }
+a:hover { color: var(--accent); }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+.skip-link { position: absolute; top: -90px; left: 18px; z-index: 20; padding: 8px 14px; background: var(--paper); }
+.skip-link:focus { top: 12px; }
+.wrap { max-width: 1080px; margin: auto; padding: 0 42px; }
+.site-header { border-bottom: 1px solid var(--line); }
+.header-inner { min-height: 78px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+.wordmark { font-family: Georgia, 'Times New Roman', serif; font-size: 22px; font-weight: 700; text-decoration: none; line-height: 1.2; }
+.site-nav { display: flex; gap: 27px; align-items: center; }
+.site-nav a { text-decoration: none; font-size: 13px; font-weight: 600; }
+.site-nav a:hover { text-decoration: underline; text-underline-offset: 5px; }
+.hero { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); grid-template-areas: "title title" "copy logo"; align-items: center; column-gap: clamp(36px, 6vw, 95px); row-gap: 38px; padding-top: 75px; padding-bottom: 87px; }
+.hero > h1 { grid-area: title; }
+.hero-copy { grid-area: copy; max-width: 440px; }
+.hero-links { display: flex; flex-direction: column; align-items: flex-start; gap: 11px; }
+.kicker { margin: 0 0 18px; font-size: 13px; letter-spacing: .025em; color: var(--accent); font-weight: 700; }
+h1, h2 { font-family: Georgia, 'Times New Roman', serif; font-weight: 400; letter-spacing: -.035em; line-height: 1.15; }
+h1 { font-size: clamp(33px, 3.75vw, 43px); margin: 0; max-width: none; }
+h2 { font-size: clamp(30px, 3.3vw, 42px); margin: 0 0 18px; }
+.hero p:not(.kicker) { margin: 0 0 25px; color: var(--muted); font-size: 17px; line-height: 1.8; }
+.text-link { display: inline-block; font-weight: 700; color: var(--accent); text-underline-offset: 5px; text-decoration-thickness: 1px; }
+.text-link:hover { color: var(--ink); }
+.logo { grid-area: logo; margin: 0; }
+.logo img { display: block; width: 100%; height: auto; }
+.section-rule { border: 0; border-top: 1px solid var(--line); margin: 0; }
+.information { display: grid; grid-template-columns: 35% minmax(0, 1fr); gap: 75px; padding-top: 76px; padding-bottom: 85px; }
+.information p { margin: 0 0 19px; max-width: 615px; }
+.information p:last-child { margin-bottom: 0; }
+.info-copy { color: var(--muted); }
+.market-section { background: var(--soft); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.market-content { padding-top: 73px; padding-bottom: 83px; }
+.market-content > p { max-width: 650px; color: var(--muted); margin: 0 0 28px; }
+.market-list { list-style: none; padding: 0; margin: 0; max-width: 740px; }
+.market-row + .market-row { border-top: 0; }
+.market-row { border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); display: grid; grid-template-columns: 180px 1fr; gap: 20px; padding: 21px 0; max-width: 740px; }
+.market-row strong { font-family: Georgia, 'Times New Roman', serif; font-weight: 700; font-size: 21px; }
+.market-row span { align-self: center; color: var(--muted); }
+.market-note { font-size: 14px; padding-top: 18px; margin-bottom: 0 !important; }
+.follow { padding-top: 72px; padding-bottom: 94px; }
+.follow p { margin: 0 0 19px; color: var(--muted); }
+.follow .social { font-family: Georgia, 'Times New Roman', serif; font-size: 25px; }
+.site-footer { border-top: 1px solid var(--line); }
+.footer-inner { min-height: 82px; display: flex; align-items: center; justify-content: space-between; gap: 20px; font-size: 13px; color: var(--muted); }
+.footer-inner strong { font-family: Georgia, 'Times New Roman', serif; color: var(--ink); font-size: 16px; }
+@media (max-width: 760px) {
+  .wrap { padding-left: 24px; padding-right: 24px; }
+  .header-inner { min-height: 76px; flex-wrap: wrap; padding-top: 15px; padding-bottom: 15px; }
+  .site-nav { gap: 20px; }
+  .hero { grid-template-columns: 1fr; grid-template-areas: "title" "logo" "copy"; row-gap: 24px; align-items: stretch; padding-top: 34px; padding-bottom: 61px; }
+  .logo { max-width: 490px; }
+  .hero-copy { max-width: 600px; }
+  h1 { font-size: clamp(30px, 6vw, 39px); }
+  .hero p:not(.kicker) { font-size: 16px; }
+  .information { grid-template-columns: 1fr; gap: 8px; padding-top: 53px; padding-bottom: 65px; }
+  .market-content { padding-top: 54px; padding-bottom: 64px; }
+  .follow { padding-top: 54px; padding-bottom: 65px; }
+}
+@media (max-width: 450px) {
+  .header-inner { align-items: start; gap: 12px; }
+  .site-nav { gap: 19px; }
+  .wordmark { font-size: 21px; }
+  .site-nav a { font-size: 12px; }
+  .market-row { grid-template-columns: 1fr; gap: 3px; }
+  .market-row strong { font-size: 20px; }
+  .footer-inner { flex-direction: column; justify-content: center; align-items: flex-start; gap: 2px; padding-top: 20px; padding-bottom: 20px; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+/* Literary reference: understated footer section, without decorative marks. */
+.quotation { padding-top: 65px; padding-bottom: 71px; border-top: 1px solid var(--line); }
+.quotation h2 { font-size: clamp(25px, 2.8vw, 33px); margin-bottom: 20px; }
+.quotation blockquote { margin: 0; padding: 0; max-width: 700px; }
+.quotation blockquote p { font-family: Georgia, 'Times New Roman', serif; font-size: clamp(20px, 2.1vw, 25px); line-height: 1.5; margin: 0 0 9px; }
+.quotation blockquote footer { color: var(--muted); font-size: 14px; }
+.quotation .quote-source { font-size: 14px; margin: 18px 0 0; }
+@media (max-width: 760px) {
+  .quotation { padding-top: 48px; padding-bottom: 55px; }
+}
