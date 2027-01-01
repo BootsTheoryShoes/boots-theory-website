@@ -11,5 +11,5 @@ window.bootsTheoryAgenda = {
     { datum: "Mei 2027", naam: "Eerste markt", locatie: "datum en locatie volgen." }
   ],
 
-  opmerking: "Volg ons ook op Instagram voor de laatste updates!."
+  opmerking: "Volg ons ook op Instagram voor de laatste updates!"
 };
